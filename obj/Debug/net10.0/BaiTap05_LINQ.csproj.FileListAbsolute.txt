@@ -1,0 +1,15 @@
+C:\Users\Admin\Downloads\23T1020118_TranQuangDung\BaiTap05_LINQ\bin\Debug\net10.0\BaiTap05_LINQ.exe
+C:\Users\Admin\Downloads\23T1020118_TranQuangDung\BaiTap05_LINQ\bin\Debug\net10.0\BaiTap05_LINQ.deps.json
+C:\Users\Admin\Downloads\23T1020118_TranQuangDung\BaiTap05_LINQ\bin\Debug\net10.0\BaiTap05_LINQ.runtimeconfig.json
+C:\Users\Admin\Downloads\23T1020118_TranQuangDung\BaiTap05_LINQ\bin\Debug\net10.0\BaiTap05_LINQ.dll
+C:\Users\Admin\Downloads\23T1020118_TranQuangDung\BaiTap05_LINQ\bin\Debug\net10.0\BaiTap05_LINQ.pdb
+C:\Users\Admin\Downloads\23T1020118_TranQuangDung\BaiTap05_LINQ\obj\Debug\net10.0\BaiTap05_LINQ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\23T1020118_TranQuangDung\BaiTap05_LINQ\obj\Debug\net10.0\BaiTap05_LINQ.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\23T1020118_TranQuangDung\BaiTap05_LINQ\obj\Debug\net10.0\BaiTap05_LINQ.AssemblyInfo.cs
+C:\Users\Admin\Downloads\23T1020118_TranQuangDung\BaiTap05_LINQ\obj\Debug\net10.0\BaiTap05_LINQ.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\23T1020118_TranQuangDung\BaiTap05_LINQ\obj\Debug\net10.0\BaiTap05_LINQ.sourcelink.json
+C:\Users\Admin\Downloads\23T1020118_TranQuangDung\BaiTap05_LINQ\obj\Debug\net10.0\BaiTap05_LINQ.dll
+C:\Users\Admin\Downloads\23T1020118_TranQuangDung\BaiTap05_LINQ\obj\Debug\net10.0\refint\BaiTap05_LINQ.dll
+C:\Users\Admin\Downloads\23T1020118_TranQuangDung\BaiTap05_LINQ\obj\Debug\net10.0\BaiTap05_LINQ.pdb
+C:\Users\Admin\Downloads\23T1020118_TranQuangDung\BaiTap05_LINQ\obj\Debug\net10.0\BaiTap05_LINQ.genruntimeconfig.cache
+C:\Users\Admin\Downloads\23T1020118_TranQuangDung\BaiTap05_LINQ\obj\Debug\net10.0\ref\BaiTap05_LINQ.dll

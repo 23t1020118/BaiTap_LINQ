@@ -1,0 +1,4002 @@
+﻿[
+  {
+    "MaSo": "SV001",
+    "HoTen": "Trần Thanh Phúc",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 8.4,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV002",
+    "HoTen": "Đặng Thu Hải",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 4.96,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV003",
+    "HoTen": "Vũ Thanh Hải",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 7.25,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV004",
+    "HoTen": "Huỳnh Ngọc Linh",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 5.19,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV005",
+    "HoTen": "Huỳnh Thanh Thảo",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 6.8,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV006",
+    "HoTen": "Nguyễn Ngọc Khánh",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 8.38,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV007",
+    "HoTen": "Lê Hữu Cường",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 3.84,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV008",
+    "HoTen": "Bùi Gia An",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 8.89,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV009",
+    "HoTen": "Lê Ngọc Cường",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 7.42,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV010",
+    "HoTen": "Huỳnh Gia Thảo",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 4.59,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV011",
+    "HoTen": "Đặng Thu Hải",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 5.67,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV012",
+    "HoTen": "Trần Văn Bình",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 6.46,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV013",
+    "HoTen": "Trần Thị Nhung",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 5.47,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV014",
+    "HoTen": "Võ Minh Dũng",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 6.51,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV015",
+    "HoTen": "Phan Đức Phúc",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 6.81,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV016",
+    "HoTen": "Trần Thanh Khánh",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 9.35,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV017",
+    "HoTen": "Vũ Văn Hải",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 9.25,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV018",
+    "HoTen": "Đặng Thị Lan",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 9.22,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV019",
+    "HoTen": "Đặng Thu Dũng",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 8.19,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV020",
+    "HoTen": "Bùi Minh Nhung",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 4.32,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV021",
+    "HoTen": "Trần Minh Bình",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 3.54,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV022",
+    "HoTen": "Vũ Thanh Lan",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 5.58,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV023",
+    "HoTen": "Phan Đức Lan",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 5.58,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV024",
+    "HoTen": "Trần Thu Minh",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 9.24,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV025",
+    "HoTen": "Nguyễn Gia Nhung",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 4.32,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV026",
+    "HoTen": "Vũ Quang Lan",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 4.52,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV027",
+    "HoTen": "Hoàng Thanh Nhung",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 4.34,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV028",
+    "HoTen": "Võ Thu Huy",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 5.69,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV029",
+    "HoTen": "Hoàng Thanh Bình",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 7.05,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV030",
+    "HoTen": "Võ Thị Dung",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 4.64,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV031",
+    "HoTen": "Lê Ngọc Tuấn",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 7.07,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV032",
+    "HoTen": "Phạm Thị Linh",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 8.66,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV033",
+    "HoTen": "Trần Minh Bình",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 8.31,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV034",
+    "HoTen": "Võ Thị Linh",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 5.85,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV035",
+    "HoTen": "Đỗ Ngọc Linh",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 9.65,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV036",
+    "HoTen": "Nguyễn Thanh Phúc",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 6.02,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV037",
+    "HoTen": "Huỳnh Đức Minh",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 8.09,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV038",
+    "HoTen": "Đặng Đức Khánh",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 8.62,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV039",
+    "HoTen": "Lê Đức Hà",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 4.85,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV040",
+    "HoTen": "Đỗ Hữu Thảo",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 5.52,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV041",
+    "HoTen": "Lê Văn Linh",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 4.21,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV042",
+    "HoTen": "Võ Thanh Trang",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 6.44,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV043",
+    "HoTen": "Hoàng Đức Lan",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 4.22,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV044",
+    "HoTen": "Đỗ Thanh Cường",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 8.41,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV045",
+    "HoTen": "Phan Văn Phương",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 7.48,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV046",
+    "HoTen": "Trần Đức Linh",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 6.48,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV047",
+    "HoTen": "Lê Ngọc Tuấn",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 3.93,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV048",
+    "HoTen": "Nguyễn Gia Trang",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 6.11,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV049",
+    "HoTen": "Bùi Thị An",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 6.94,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV050",
+    "HoTen": "Vũ Văn Quân",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 9.14,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV051",
+    "HoTen": "Đỗ Ngọc Quân",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 9.42,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV052",
+    "HoTen": "Lê Minh Cường",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 5.97,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV053",
+    "HoTen": "Hoàng Gia Trang",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 8.19,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV054",
+    "HoTen": "Hoàng Đức An",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 3.98,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV055",
+    "HoTen": "Phạm Hữu Hà",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 8.34,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV056",
+    "HoTen": "Võ Thu Hà",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 9.58,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV057",
+    "HoTen": "Nguyễn Văn Huy",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 7.89,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV058",
+    "HoTen": "Bùi Minh Phương",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 9.88,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV059",
+    "HoTen": "Đỗ Ngọc Bình",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 7.56,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV060",
+    "HoTen": "Huỳnh Ngọc Khánh",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 7.53,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV061",
+    "HoTen": "Nguyễn Minh Cường",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 7.28,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV062",
+    "HoTen": "Nguyễn Thu Dung",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 5.38,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV063",
+    "HoTen": "Đỗ Thị Phương",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 5.63,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV064",
+    "HoTen": "Võ Quang Bình",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 9.14,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV065",
+    "HoTen": "Vũ Quang Thảo",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 8.02,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV066",
+    "HoTen": "Huỳnh Gia Minh",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 4.14,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV067",
+    "HoTen": "Phan Đức Nhung",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 9.75,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV068",
+    "HoTen": "Trần Văn Bình",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 3.94,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV069",
+    "HoTen": "Phạm Hữu Tuấn",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 6.73,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV070",
+    "HoTen": "Bùi Ngọc Linh",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 4.69,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV071",
+    "HoTen": "Phan Hữu Huy",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 9.83,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV072",
+    "HoTen": "Phạm Quang Hà",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 4.95,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV073",
+    "HoTen": "Võ Gia Huy",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 3.88,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV074",
+    "HoTen": "Hoàng Quang Hà",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 5.94,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV075",
+    "HoTen": "Phan Đức Cường",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 5.13,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV076",
+    "HoTen": "Vũ Đức Bình",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 5.93,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV077",
+    "HoTen": "Trần Gia Huy",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 4.12,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV078",
+    "HoTen": "Nguyễn Ngọc An",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 4.55,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV079",
+    "HoTen": "Lê Đức Khánh",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 8.87,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV080",
+    "HoTen": "Võ Gia Huy",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 5.79,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV081",
+    "HoTen": "Đặng Hữu Huy",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 3.75,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV082",
+    "HoTen": "Vũ Ngọc An",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 7.69,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV083",
+    "HoTen": "Đỗ Văn Minh",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 4.38,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV084",
+    "HoTen": "Nguyễn Minh Huy",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 5.1,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV085",
+    "HoTen": "Nguyễn Đức Quân",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 7.58,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV086",
+    "HoTen": "Võ Đức Bình",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 8.41,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV087",
+    "HoTen": "Lê Gia Tuấn",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 8.04,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV088",
+    "HoTen": "Đặng Gia Lan",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 7.94,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV089",
+    "HoTen": "Hoàng Quang Tuấn",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 8.07,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV090",
+    "HoTen": "Lê Minh Minh",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 6.65,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV091",
+    "HoTen": "Phan Thị Linh",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 6.97,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV092",
+    "HoTen": "Phạm Thị Bình",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 6.29,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV093",
+    "HoTen": "Đặng Quang Cường",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 6.74,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV094",
+    "HoTen": "Đặng Quang Trang",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 9.08,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV095",
+    "HoTen": "Đỗ Thị Nhung",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 8.22,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV096",
+    "HoTen": "Phạm Minh Nhung",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 8.44,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV097",
+    "HoTen": "Nguyễn Ngọc Nam",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 9.71,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV098",
+    "HoTen": "Đặng Quang Dung",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 8.51,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV099",
+    "HoTen": "Trần Ngọc Linh",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 7.05,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV100",
+    "HoTen": "Phạm Thanh Minh",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 7.18,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV101",
+    "HoTen": "Võ Ngọc Dung",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 6.72,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV102",
+    "HoTen": "Nguyễn Đức Minh",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 9.57,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV103",
+    "HoTen": "Bùi Văn Nhung",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 9.77,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV104",
+    "HoTen": "Huỳnh Gia Minh",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 6.3,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV105",
+    "HoTen": "Huỳnh Đức Hà",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 7.97,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV106",
+    "HoTen": "Võ Quang Tuấn",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 9.8,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV107",
+    "HoTen": "Bùi Thu Phương",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 4.99,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV108",
+    "HoTen": "Trần Quang Nam",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 7.61,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV109",
+    "HoTen": "Bùi Đức Lan",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 5.46,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV110",
+    "HoTen": "Lê Thu Phương",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 8.82,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV111",
+    "HoTen": "Lê Gia Huy",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 7.35,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV112",
+    "HoTen": "Bùi Minh Phúc",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 8.72,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV113",
+    "HoTen": "Trần Hữu Phương",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 6.09,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV114",
+    "HoTen": "Huỳnh Minh Thảo",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 6.13,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV115",
+    "HoTen": "Võ Thu Nhung",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 3.84,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV116",
+    "HoTen": "Đỗ Ngọc Thảo",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 6.86,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV117",
+    "HoTen": "Phạm Thị Dung",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 7.48,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV118",
+    "HoTen": "Phan Đức Trang",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 3.5,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV119",
+    "HoTen": "Lê Văn Dung",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 4.06,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV120",
+    "HoTen": "Đặng Đức Bình",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 7.94,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV121",
+    "HoTen": "Vũ Minh Dung",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 6.08,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV122",
+    "HoTen": "Phạm Minh Phúc",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 6.97,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV123",
+    "HoTen": "Trần Đức Lan",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 9.36,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV124",
+    "HoTen": "Võ Văn Dũng",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 9.08,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV125",
+    "HoTen": "Đặng Quang An",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 9.44,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV126",
+    "HoTen": "Đặng Hữu Cường",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 5.72,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV127",
+    "HoTen": "Huỳnh Hữu Hải",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 6.39,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV128",
+    "HoTen": "Huỳnh Thanh Quân",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 9.01,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV129",
+    "HoTen": "Đặng Gia Nam",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 4.39,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV130",
+    "HoTen": "Nguyễn Thị Phương",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 6.08,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV131",
+    "HoTen": "Đỗ Thanh Minh",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 5.25,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV132",
+    "HoTen": "Phan Đức Bình",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 7.01,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV133",
+    "HoTen": "Hoàng Quang Phúc",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 5.58,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV134",
+    "HoTen": "Trần Văn Thảo",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 4.02,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV135",
+    "HoTen": "Lê Hữu Huy",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 5.78,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV136",
+    "HoTen": "Đỗ Hữu Trang",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 6.53,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV137",
+    "HoTen": "Vũ Gia Hà",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 8.8,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV138",
+    "HoTen": "Bùi Ngọc Dung",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 5.78,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV139",
+    "HoTen": "Đỗ Minh Nam",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 4.33,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV140",
+    "HoTen": "Phạm Thu Bình",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 5.91,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV141",
+    "HoTen": "Phạm Đức Quân",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 7.54,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV142",
+    "HoTen": "Vũ Quang Hải",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 7.94,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV143",
+    "HoTen": "Phạm Thị Bình",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 8.06,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV144",
+    "HoTen": "Trần Thị Minh",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 9.84,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV145",
+    "HoTen": "Hoàng Gia Quân",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 5.04,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV146",
+    "HoTen": "Đỗ Thanh Khánh",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 5.36,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV147",
+    "HoTen": "Huỳnh Thanh Bình",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 3.94,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV148",
+    "HoTen": "Hoàng Quang Tuấn",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 5.58,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV149",
+    "HoTen": "Phạm Ngọc Hà",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 5.48,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV150",
+    "HoTen": "Phan Minh Hà",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 7.99,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV151",
+    "HoTen": "Bùi Thanh Phúc",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 7.4,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV152",
+    "HoTen": "Lê Hữu Linh",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 9.46,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV153",
+    "HoTen": "Hoàng Quang Trang",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 9.89,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV154",
+    "HoTen": "Lê Thị Bình",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 4.09,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV155",
+    "HoTen": "Hoàng Ngọc Hải",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 9.68,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV156",
+    "HoTen": "Trần Thị An",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 4.31,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV157",
+    "HoTen": "Trần Thu Minh",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 3.91,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV158",
+    "HoTen": "Đặng Gia Hà",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 3.68,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV159",
+    "HoTen": "Trần Ngọc Dung",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 9.71,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV160",
+    "HoTen": "Phan Hữu Phương",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 6.98,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV161",
+    "HoTen": "Vũ Minh Hà",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 7.53,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV162",
+    "HoTen": "Đỗ Đức Trang",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 9.12,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV163",
+    "HoTen": "Phạm Hữu Phúc",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 5.46,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV164",
+    "HoTen": "Phạm Minh Dũng",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 6.89,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV165",
+    "HoTen": "Nguyễn Thanh Trang",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 6.84,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV166",
+    "HoTen": "Lê Thanh Lan",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 6.03,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV167",
+    "HoTen": "Đỗ Ngọc Dũng",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 4.61,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV168",
+    "HoTen": "Đặng Thanh Linh",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 9.43,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV169",
+    "HoTen": "Lê Gia Hải",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 3.68,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV170",
+    "HoTen": "Phạm Văn Tuấn",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 5.55,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV171",
+    "HoTen": "Đỗ Gia Quân",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 4.44,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV172",
+    "HoTen": "Vũ Ngọc Nhung",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 8.59,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV173",
+    "HoTen": "Nguyễn Thanh Hải",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 7.63,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV174",
+    "HoTen": "Đặng Thị Huy",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 5.29,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV175",
+    "HoTen": "Lê Gia Phúc",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 6.28,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV176",
+    "HoTen": "Võ Thu Khánh",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 8.04,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV177",
+    "HoTen": "Bùi Ngọc Tuấn",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 9.47,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV178",
+    "HoTen": "Đặng Văn Tuấn",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 7.4,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV179",
+    "HoTen": "Võ Thu Trang",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 9.3,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV180",
+    "HoTen": "Đỗ Gia Dung",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 3.61,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV181",
+    "HoTen": "Hoàng Quang Hải",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 9.46,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV182",
+    "HoTen": "Trần Văn Trang",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 3.89,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV183",
+    "HoTen": "Phan Văn Bình",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 3.86,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV184",
+    "HoTen": "Phan Minh Bình",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 4.03,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV185",
+    "HoTen": "Huỳnh Ngọc Dũng",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 8.37,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV186",
+    "HoTen": "Trần Đức Tuấn",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 7.63,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV187",
+    "HoTen": "Trần Gia Nam",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 9.14,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV188",
+    "HoTen": "Bùi Quang Hà",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 3.88,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV189",
+    "HoTen": "Huỳnh Minh Thảo",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 8.61,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV190",
+    "HoTen": "Phan Gia Huy",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 4.81,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV191",
+    "HoTen": "Nguyễn Minh Dũng",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 6.43,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV192",
+    "HoTen": "Phan Hữu Lan",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 3.58,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV193",
+    "HoTen": "Võ Đức Phúc",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 7.21,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV194",
+    "HoTen": "Hoàng Hữu Minh",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 3.58,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV195",
+    "HoTen": "Lê Đức Cường",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 9.58,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV196",
+    "HoTen": "Lê Hữu Linh",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 3.83,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV197",
+    "HoTen": "Võ Minh Nam",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 9.74,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV198",
+    "HoTen": "Đỗ Đức Minh",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 3.78,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV199",
+    "HoTen": "Phạm Hữu Tuấn",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 9.3,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV200",
+    "HoTen": "Võ Hữu Quân",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 6.28,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV201",
+    "HoTen": "Huỳnh Minh Hải",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 4.54,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV202",
+    "HoTen": "Võ Thu Cường",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 8.8,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV203",
+    "HoTen": "Huỳnh Hữu Tuấn",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 6.72,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV204",
+    "HoTen": "Vũ Hữu Linh",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 5.99,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV205",
+    "HoTen": "Bùi Thanh Thảo",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 6.02,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV206",
+    "HoTen": "Phạm Minh Tuấn",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 6,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV207",
+    "HoTen": "Bùi Thanh Nam",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 5.17,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV208",
+    "HoTen": "Trần Đức Bình",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 7.64,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV209",
+    "HoTen": "Phan Thanh Dung",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 5.88,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV210",
+    "HoTen": "Bùi Thị Hải",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 8.95,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV211",
+    "HoTen": "Đặng Đức Dũng",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 4.12,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV212",
+    "HoTen": "Nguyễn Minh Thảo",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 7.24,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV213",
+    "HoTen": "Phan Đức Lan",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 6.96,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV214",
+    "HoTen": "Đặng Quang Lan",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 6.77,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV215",
+    "HoTen": "Hoàng Gia Dũng",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 9.74,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV216",
+    "HoTen": "Lê Đức An",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 3.99,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV217",
+    "HoTen": "Trần Ngọc Phương",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 9.89,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV218",
+    "HoTen": "Nguyễn Hữu Dũng",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 6.8,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV219",
+    "HoTen": "Đặng Đức Lan",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 6.79,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV220",
+    "HoTen": "Đỗ Đức Dũng",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 8.26,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV221",
+    "HoTen": "Đặng Minh Khánh",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 5.61,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV222",
+    "HoTen": "Hoàng Quang An",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 5.64,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV223",
+    "HoTen": "Hoàng Minh Tuấn",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 6.15,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV224",
+    "HoTen": "Hoàng Quang Quân",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 8.76,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV225",
+    "HoTen": "Lê Gia Hải",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 4.64,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV226",
+    "HoTen": "Đỗ Quang Phương",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 8.91,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV227",
+    "HoTen": "Bùi Văn Lan",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 3.55,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV228",
+    "HoTen": "Đỗ Quang Minh",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 9.33,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV229",
+    "HoTen": "Phạm Thu Bình",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 7.66,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV230",
+    "HoTen": "Trần Minh Cường",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 3.75,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV231",
+    "HoTen": "Trần Thanh Phương",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 7.04,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV232",
+    "HoTen": "Lê Minh Phúc",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 3.83,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV233",
+    "HoTen": "Phạm Thu Huy",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 4.05,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV234",
+    "HoTen": "Phan Thu Bình",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 3.91,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV235",
+    "HoTen": "Bùi Minh Nam",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 9.47,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV236",
+    "HoTen": "Đặng Hữu Huy",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 4.28,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV237",
+    "HoTen": "Vũ Văn Trang",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 3.91,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV238",
+    "HoTen": "Nguyễn Minh Bình",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 9.05,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV239",
+    "HoTen": "Lê Gia Dung",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 5.57,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV240",
+    "HoTen": "Võ Thanh Trang",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 8.48,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV241",
+    "HoTen": "Đặng Thị Hà",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 8.71,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV242",
+    "HoTen": "Đặng Gia Hà",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 5.66,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV243",
+    "HoTen": "Võ Ngọc Dung",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 5.65,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV244",
+    "HoTen": "Phạm Gia Lan",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 8.96,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV245",
+    "HoTen": "Phan Văn Dũng",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 8.55,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV246",
+    "HoTen": "Đặng Minh An",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 8.44,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV247",
+    "HoTen": "Đỗ Gia Nhung",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 4.3,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV248",
+    "HoTen": "Phạm Thanh Dung",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 9.78,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV249",
+    "HoTen": "Nguyễn Đức Lan",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 8.29,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV250",
+    "HoTen": "Võ Hữu Nhung",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 8.8,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV251",
+    "HoTen": "Huỳnh Văn Lan",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 4.95,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV252",
+    "HoTen": "Huỳnh Hữu Hà",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 3.75,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV253",
+    "HoTen": "Trần Thu Dung",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 5.17,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV254",
+    "HoTen": "Bùi Đức Khánh",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 5.35,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV255",
+    "HoTen": "Hoàng Quang Nam",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 9.77,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV256",
+    "HoTen": "Lê Thị Quân",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 4.31,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV257",
+    "HoTen": "Nguyễn Ngọc Nhung",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 7.65,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV258",
+    "HoTen": "Huỳnh Minh Trang",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 7.1,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV259",
+    "HoTen": "Vũ Văn Quân",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 5.94,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV260",
+    "HoTen": "Võ Văn Phúc",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 7.24,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV261",
+    "HoTen": "Huỳnh Đức Nhung",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 8.74,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV262",
+    "HoTen": "Phan Thị Huy",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 3.8,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV263",
+    "HoTen": "Đỗ Văn Dung",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 5.21,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV264",
+    "HoTen": "Võ Đức Phương",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 5.98,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV265",
+    "HoTen": "Bùi Đức Huy",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 5.81,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV266",
+    "HoTen": "Hoàng Ngọc Dung",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 9.59,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV267",
+    "HoTen": "Trần Thị Dũng",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 8.7,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV268",
+    "HoTen": "Hoàng Thanh Minh",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 7.87,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV269",
+    "HoTen": "Bùi Hữu Phương",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 7.24,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV270",
+    "HoTen": "Đặng Thanh Cường",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 3.59,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV271",
+    "HoTen": "Lê Thu Minh",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 5.31,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV272",
+    "HoTen": "Vũ Ngọc Linh",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 8.85,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV273",
+    "HoTen": "Trần Văn Trang",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 8.48,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV274",
+    "HoTen": "Trần Thị Phương",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 7.42,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV275",
+    "HoTen": "Phan Minh Lan",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 8.63,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV276",
+    "HoTen": "Trần Ngọc An",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 9.93,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV277",
+    "HoTen": "Lê Thanh Nam",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 5.76,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV278",
+    "HoTen": "Võ Thu Thảo",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 8.71,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV279",
+    "HoTen": "Bùi Đức Phương",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 7.93,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV280",
+    "HoTen": "Phan Ngọc Tuấn",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 6.04,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV281",
+    "HoTen": "Đỗ Ngọc Tuấn",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 6.23,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV282",
+    "HoTen": "Nguyễn Gia Khánh",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 7.05,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV283",
+    "HoTen": "Đỗ Quang Phương",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 5.38,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV284",
+    "HoTen": "Nguyễn Gia Phúc",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 8.94,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV285",
+    "HoTen": "Đặng Đức Tuấn",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 8.21,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV286",
+    "HoTen": "Bùi Đức Minh",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 8.94,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV287",
+    "HoTen": "Hoàng Thanh An",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 9.49,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV288",
+    "HoTen": "Đỗ Ngọc Trang",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 6.55,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV289",
+    "HoTen": "Võ Thu Huy",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 9.2,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV290",
+    "HoTen": "Trần Đức Nhung",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 7.02,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV291",
+    "HoTen": "Võ Quang Bình",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 6.06,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV292",
+    "HoTen": "Vũ Thị Bình",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 9.74,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV293",
+    "HoTen": "Trần Văn Bình",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 4.22,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV294",
+    "HoTen": "Phan Thu Bình",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 6.92,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV295",
+    "HoTen": "Phan Đức Huy",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 8.48,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV296",
+    "HoTen": "Hoàng Thu Minh",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 6.38,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV297",
+    "HoTen": "Trần Gia Hải",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 5.15,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV298",
+    "HoTen": "Huỳnh Quang Khánh",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 7.67,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV299",
+    "HoTen": "Vũ Minh Dũng",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 4.28,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV300",
+    "HoTen": "Lê Quang Phúc",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 9.63,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV301",
+    "HoTen": "Phạm Thanh Quân",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 6.98,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV302",
+    "HoTen": "Phạm Văn Hà",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 9.47,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV303",
+    "HoTen": "Phan Ngọc Quân",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 3.51,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV304",
+    "HoTen": "Phạm Đức Thảo",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 6.71,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV305",
+    "HoTen": "Võ Ngọc Phúc",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 5.33,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV306",
+    "HoTen": "Phan Thu Phương",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 5.74,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV307",
+    "HoTen": "Đặng Minh Lan",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 9.24,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV308",
+    "HoTen": "Võ Thu Cường",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 6.06,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV309",
+    "HoTen": "Trần Đức Khánh",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 8.66,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV310",
+    "HoTen": "Hoàng Gia Nhung",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 9.13,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV311",
+    "HoTen": "Đỗ Thanh Thảo",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 8.04,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV312",
+    "HoTen": "Đỗ Thanh Bình",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 9.62,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV313",
+    "HoTen": "Vũ Gia Khánh",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 6.76,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV314",
+    "HoTen": "Đỗ Minh Thảo",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 7.16,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV315",
+    "HoTen": "Đỗ Văn Huy",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 6.02,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV316",
+    "HoTen": "Lê Hữu Dung",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 8.97,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV317",
+    "HoTen": "Võ Minh Lan",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 9.18,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV318",
+    "HoTen": "Đỗ Hữu Trang",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 7.73,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV319",
+    "HoTen": "Đỗ Hữu Cường",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 4.73,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV320",
+    "HoTen": "Phan Hữu Quân",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 7.89,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV321",
+    "HoTen": "Đỗ Văn An",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 7.28,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV322",
+    "HoTen": "Hoàng Ngọc Cường",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 9.28,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV323",
+    "HoTen": "Đặng Văn Quân",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 4.17,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV324",
+    "HoTen": "Đỗ Thanh An",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 9.99,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV325",
+    "HoTen": "Lê Thị Phúc",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 6.5,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV326",
+    "HoTen": "Đặng Thị Nhung",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 3.94,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV327",
+    "HoTen": "Phạm Thị Phương",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 8.67,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV328",
+    "HoTen": "Bùi Thị Nam",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 5.92,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV329",
+    "HoTen": "Đặng Thu Tuấn",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 9.49,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV330",
+    "HoTen": "Phan Hữu Trang",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 4.26,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV331",
+    "HoTen": "Đặng Gia Phúc",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 8.82,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV332",
+    "HoTen": "Trần Minh Linh",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 7.79,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV333",
+    "HoTen": "Phan Quang Phúc",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 4.07,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV334",
+    "HoTen": "Đỗ Gia Huy",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 9.04,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV335",
+    "HoTen": "Hoàng Gia Dũng",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 7.42,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV336",
+    "HoTen": "Nguyễn Thu Hà",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 3.87,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV337",
+    "HoTen": "Võ Văn Bình",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 5.72,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV338",
+    "HoTen": "Đỗ Hữu Phúc",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 4.29,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV339",
+    "HoTen": "Lê Văn Huy",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 9.66,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV340",
+    "HoTen": "Lê Gia Phúc",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 5.43,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV341",
+    "HoTen": "Nguyễn Đức Linh",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 5.87,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV342",
+    "HoTen": "Phan Gia An",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 8.52,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV343",
+    "HoTen": "Trần Minh Nam",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 9.35,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV344",
+    "HoTen": "Lê Minh Hải",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 8.61,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV345",
+    "HoTen": "Nguyễn Thị Trang",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 7.1,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV346",
+    "HoTen": "Võ Đức Huy",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 5.82,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV347",
+    "HoTen": "Đặng Hữu Cường",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 6.22,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV348",
+    "HoTen": "Nguyễn Thị Hải",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 6.72,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV349",
+    "HoTen": "Hoàng Thanh Lan",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 8.91,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV350",
+    "HoTen": "Hoàng Văn Lan",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 9.46,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV351",
+    "HoTen": "Vũ Văn Lan",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 4.54,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV352",
+    "HoTen": "Phạm Gia Dũng",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 9.23,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV353",
+    "HoTen": "Phạm Gia Nam",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 4.51,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV354",
+    "HoTen": "Phạm Thanh Cường",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 6.4,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV355",
+    "HoTen": "Đặng Thanh Hải",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 4.84,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV356",
+    "HoTen": "Trần Thanh Lan",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 4.62,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV357",
+    "HoTen": "Nguyễn Minh Phương",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 5.19,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV358",
+    "HoTen": "Đặng Đức Cường",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 7.5,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV359",
+    "HoTen": "Huỳnh Minh Trang",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 7.05,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV360",
+    "HoTen": "Vũ Văn An",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 4.73,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV361",
+    "HoTen": "Hoàng Gia Quân",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 4.27,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV362",
+    "HoTen": "Vũ Ngọc Tuấn",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 9.22,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV363",
+    "HoTen": "Hoàng Ngọc Hải",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 6.3,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV364",
+    "HoTen": "Võ Thu Lan",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 8.75,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV365",
+    "HoTen": "Phạm Ngọc Trang",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 9.99,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV366",
+    "HoTen": "Nguyễn Minh Tuấn",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 5.37,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV367",
+    "HoTen": "Phan Văn Dũng",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 8.68,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV368",
+    "HoTen": "Huỳnh Quang Thảo",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 5.97,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV369",
+    "HoTen": "Lê Quang Quân",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 7.07,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV370",
+    "HoTen": "Huỳnh Gia Nam",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 9.25,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV371",
+    "HoTen": "Phạm Đức Khánh",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 3.88,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV372",
+    "HoTen": "Bùi Gia Quân",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 8.36,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV373",
+    "HoTen": "Võ Gia Minh",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 9.26,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV374",
+    "HoTen": "Lê Thanh An",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 8.77,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV375",
+    "HoTen": "Nguyễn Thanh Tuấn",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 7.18,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV376",
+    "HoTen": "Bùi Văn Lan",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 7.92,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV377",
+    "HoTen": "Hoàng Đức Nam",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 5.09,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV378",
+    "HoTen": "Hoàng Đức Hải",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 3.88,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV379",
+    "HoTen": "Đặng Gia Nam",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 9.16,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV380",
+    "HoTen": "Hoàng Thu Huy",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 5.41,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV381",
+    "HoTen": "Đặng Văn Hà",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 4.28,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV382",
+    "HoTen": "Đặng Quang Dung",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 7.24,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV383",
+    "HoTen": "Hoàng Hữu Bình",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 7.73,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV384",
+    "HoTen": "Trần Văn Tuấn",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 5.52,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV385",
+    "HoTen": "Phạm Minh Huy",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 9.89,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV386",
+    "HoTen": "Huỳnh Hữu Quân",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 8.28,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV387",
+    "HoTen": "Trần Quang An",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 5.71,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV388",
+    "HoTen": "Bùi Đức Thảo",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 4.64,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV389",
+    "HoTen": "Trần Minh Minh",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 6.19,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV390",
+    "HoTen": "Phan Đức Huy",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 9.03,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV391",
+    "HoTen": "Huỳnh Ngọc Nhung",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 3.78,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV392",
+    "HoTen": "Nguyễn Hữu Huy",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 9.27,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV393",
+    "HoTen": "Phan Thanh Bình",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 6.52,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV394",
+    "HoTen": "Lê Quang Quân",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 7.52,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV395",
+    "HoTen": "Phạm Minh Dũng",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 4.91,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV396",
+    "HoTen": "Võ Thanh Thảo",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 9.05,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV397",
+    "HoTen": "Đặng Đức Tuấn",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 8.97,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV398",
+    "HoTen": "Nguyễn Thu Bình",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 4.7,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV399",
+    "HoTen": "Đặng Văn Tuấn",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 4.95,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV400",
+    "HoTen": "Huỳnh Quang Cường",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 8.91,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV401",
+    "HoTen": "Đỗ Ngọc An",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 6.33,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV402",
+    "HoTen": "Trần Minh Lan",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 7.32,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV403",
+    "HoTen": "Hoàng Ngọc Nhung",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 4.35,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV404",
+    "HoTen": "Nguyễn Minh Trang",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 3.74,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV405",
+    "HoTen": "Phạm Ngọc Tuấn",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 3.85,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV406",
+    "HoTen": "Nguyễn Thị Huy",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 4.38,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV407",
+    "HoTen": "Phan Đức Hà",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 5.29,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV408",
+    "HoTen": "Lê Thu Quân",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 8.95,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV409",
+    "HoTen": "Nguyễn Thu Hà",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 9.46,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV410",
+    "HoTen": "Phan Thị An",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 5.41,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV411",
+    "HoTen": "Trần Thanh Phương",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 4.56,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV412",
+    "HoTen": "Vũ Đức Linh",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 7.83,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV413",
+    "HoTen": "Phạm Ngọc Khánh",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 4.97,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV414",
+    "HoTen": "Nguyễn Thu Bình",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 5.75,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV415",
+    "HoTen": "Phạm Thu Huy",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 7.47,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV416",
+    "HoTen": "Phan Quang Dung",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 6.56,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV417",
+    "HoTen": "Phan Thu Phương",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 8.66,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV418",
+    "HoTen": "Phan Gia Dũng",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 6.37,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV419",
+    "HoTen": "Trần Thanh Nam",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 8.51,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV420",
+    "HoTen": "Đặng Ngọc Nam",
+    "Lop": "CNTT K49-1",
+    "Khoa": "K49",
+    "DiemTB": 3.79,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV421",
+    "HoTen": "Đặng Hữu Minh",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 3.51,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV422",
+    "HoTen": "Trần Văn Thảo",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 8.44,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV423",
+    "HoTen": "Đỗ Đức Thảo",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 6.58,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV424",
+    "HoTen": "Phạm Gia Bình",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 9.08,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV425",
+    "HoTen": "Phan Đức Tuấn",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 8.22,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV426",
+    "HoTen": "Huỳnh Gia Hà",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 4.64,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV427",
+    "HoTen": "Võ Văn Trang",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 4.15,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV428",
+    "HoTen": "Lê Văn Hà",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 8.89,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV429",
+    "HoTen": "Đỗ Thanh Phương",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 4.31,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV430",
+    "HoTen": "Đặng Đức Nhung",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 6.17,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV431",
+    "HoTen": "Vũ Văn Dũng",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 9.14,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV432",
+    "HoTen": "Lê Thanh Huy",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 8.24,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV433",
+    "HoTen": "Đỗ Thu Nam",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 8.27,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV434",
+    "HoTen": "Lê Thu Dung",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 6.33,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV435",
+    "HoTen": "Đặng Gia Hà",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 8.86,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV436",
+    "HoTen": "Hoàng Minh Trang",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 9.49,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV437",
+    "HoTen": "Hoàng Thanh Hải",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 6.46,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV438",
+    "HoTen": "Vũ Đức Bình",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 9.28,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV439",
+    "HoTen": "Nguyễn Gia Phương",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 6.99,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV440",
+    "HoTen": "Phan Thị Quân",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 6.03,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV441",
+    "HoTen": "Võ Gia Phúc",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 8.29,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV442",
+    "HoTen": "Huỳnh Thu Huy",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 4.11,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV443",
+    "HoTen": "Đỗ Đức Dung",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 9.03,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV444",
+    "HoTen": "Phan Quang Khánh",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 5.42,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV445",
+    "HoTen": "Lê Văn Dũng",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 7.28,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV446",
+    "HoTen": "Đặng Thị Trang",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 9.47,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV447",
+    "HoTen": "Nguyễn Gia Lan",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 9.7,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV448",
+    "HoTen": "Võ Thu Nam",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 5.93,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV449",
+    "HoTen": "Đỗ Văn An",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 7.85,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV450",
+    "HoTen": "Nguyễn Thu Lan",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 8.71,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV451",
+    "HoTen": "Đỗ Thu Nhung",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 5.08,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV452",
+    "HoTen": "Trần Gia Dũng",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 7.25,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV453",
+    "HoTen": "Nguyễn Văn Minh",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 5.42,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV454",
+    "HoTen": "Hoàng Thanh Bình",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 9.89,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV455",
+    "HoTen": "Hoàng Ngọc An",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 7.37,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV456",
+    "HoTen": "Võ Minh Lan",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 9.82,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV457",
+    "HoTen": "Phạm Văn Phúc",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 4.6,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV458",
+    "HoTen": "Lê Thu Bình",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 7.14,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV459",
+    "HoTen": "Bùi Đức Dung",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 8.83,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV460",
+    "HoTen": "Phạm Thu Phương",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 5.45,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV461",
+    "HoTen": "Trần Thị Trang",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 5.86,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV462",
+    "HoTen": "Bùi Thị Thảo",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 5.26,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV463",
+    "HoTen": "Vũ Hữu Linh",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 5.96,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV464",
+    "HoTen": "Phan Văn Nam",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 7.29,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV465",
+    "HoTen": "Võ Minh Bình",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 5.96,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV466",
+    "HoTen": "Phạm Ngọc Tuấn",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 4.54,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV467",
+    "HoTen": "Võ Thanh Phương",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 9.15,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV468",
+    "HoTen": "Bùi Thị An",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 5.38,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV469",
+    "HoTen": "Võ Văn Hà",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 9.51,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV470",
+    "HoTen": "Nguyễn Minh Huy",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 7.49,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV471",
+    "HoTen": "Phan Đức Lan",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 4.73,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV472",
+    "HoTen": "Huỳnh Đức An",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 8.17,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV473",
+    "HoTen": "Phạm Hữu Dũng",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 7.24,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV474",
+    "HoTen": "Phạm Minh Lan",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 4.43,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV475",
+    "HoTen": "Hoàng Gia An",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 8.14,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV476",
+    "HoTen": "Võ Minh Cường",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 8.01,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV477",
+    "HoTen": "Hoàng Thanh Quân",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 7.19,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV478",
+    "HoTen": "Lê Quang Huy",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 7.25,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV479",
+    "HoTen": "Đỗ Đức Bình",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 8.3,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV480",
+    "HoTen": "Đặng Minh Trang",
+    "Lop": "CNTT K46-2",
+    "Khoa": "K46",
+    "DiemTB": 4.93,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV481",
+    "HoTen": "Lê Minh Hà",
+    "Lop": "CNTT K48-3",
+    "Khoa": "K48",
+    "DiemTB": 6.43,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV482",
+    "HoTen": "Phan Hữu Minh",
+    "Lop": "CNTT K49-3",
+    "Khoa": "K49",
+    "DiemTB": 3.84,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV483",
+    "HoTen": "Hoàng Thị Phương",
+    "Lop": "CNTT K48-1",
+    "Khoa": "K48",
+    "DiemTB": 4.04,
+    "QueQuan": "Huế"
+  },
+  {
+    "MaSo": "SV484",
+    "HoTen": "Phạm Ngọc Dũng",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 8.78,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV485",
+    "HoTen": "Vũ Văn Trang",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 6.45,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV486",
+    "HoTen": "Võ Thị Dũng",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 6.06,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV487",
+    "HoTen": "Võ Minh Phương",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 6.6,
+    "QueQuan": "Quảng Nam"
+  },
+  {
+    "MaSo": "SV488",
+    "HoTen": "Vũ Đức Thảo",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 9,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV489",
+    "HoTen": "Đỗ Quang Khánh",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 7.32,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV490",
+    "HoTen": "Trần Văn Huy",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 5.42,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV491",
+    "HoTen": "Phan Minh Dung",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 6.17,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV492",
+    "HoTen": "Phan Thanh Tuấn",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 8.89,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV493",
+    "HoTen": "Nguyễn Thu An",
+    "Lop": "CNTT K48-2",
+    "Khoa": "K48",
+    "DiemTB": 8.73,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV494",
+    "HoTen": "Phan Thị Minh",
+    "Lop": "CNTT K47-3",
+    "Khoa": "K47",
+    "DiemTB": 9.61,
+    "QueQuan": "Đà Nẵng"
+  },
+  {
+    "MaSo": "SV495",
+    "HoTen": "Đỗ Hữu Trang",
+    "Lop": "CNTT K46-3",
+    "Khoa": "K46",
+    "DiemTB": 3.58,
+    "QueQuan": "Quảng Trị"
+  },
+  {
+    "MaSo": "SV496",
+    "HoTen": "Nguyễn Văn Quân",
+    "Lop": "CNTT K46-1",
+    "Khoa": "K46",
+    "DiemTB": 8.27,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV497",
+    "HoTen": "Phạm Gia Cường",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 5.33,
+    "QueQuan": "Nghệ An"
+  },
+  {
+    "MaSo": "SV498",
+    "HoTen": "Đặng Gia Quân",
+    "Lop": "CNTT K47-1",
+    "Khoa": "K47",
+    "DiemTB": 7.13,
+    "QueQuan": "Quảng Bình"
+  },
+  {
+    "MaSo": "SV499",
+    "HoTen": "Phan Văn Hà",
+    "Lop": "CNTT K49-2",
+    "Khoa": "K49",
+    "DiemTB": 6.09,
+    "QueQuan": "Hà Tĩnh"
+  },
+  {
+    "MaSo": "SV500",
+    "HoTen": "Phạm Văn Minh",
+    "Lop": "CNTT K47-2",
+    "Khoa": "K47",
+    "DiemTB": 6.76,
+    "QueQuan": "Hà Tĩnh"
+  }
+]
